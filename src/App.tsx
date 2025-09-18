@@ -4,6 +4,7 @@ import { Dashboard } from './components/Dashboard';
 import { UserManagement } from './components/UserManagement';
 import { CloudCardShop } from './components/CloudCardShop';
 import { AgentShop } from './components/AgentShop';
+import { ProxyShop } from './proxy/components';
 import { OrderManagement } from './components/OrderManagement';
 import { CloudCardOrders } from './components/CloudCardOrders';
 import { AgentOrders } from './components/AgentOrders';
@@ -39,7 +40,7 @@ export default function App() {
       case 'cloud-card-tag-management':
         return <TagManagementNew />;
       case 'agent-shop':
-        return <AgentShop />;
+        return <ProxyShop />;
       case 'agent-orders':
         return <AgentOrders />;
       case 'points':
